@@ -1,0 +1,18 @@
+Contest 1.1: Mobile phone like/dislike predictor
+Padhai Contest 1.1 Part A:MPNeuron
+Invitation:https://www.kaggle.com/t/d2f17c83e429423bb283eca8b0be3e17
+Home:https://www.kaggle.com/c/padhai-module1-assignment
+Padhai Contest 1.1 Part B:Perceptron
+Invitation:https://www.kaggle.com/t/cf7b88b077194387bf318c0e5e36918f
+Home:https://www.kaggle.com/c/padhai-module1-assignment2
+
+
+Contest 1.2: Binary Text/NoText Classification
+Level 1 competetion link:https://www.kaggle.com/t/bde616c5bf8c44d8bdae110ce541e8d5
+Level 2 competetion link:https://www.kaggle.com/t/5c12672a52bc4f1ab7e5e82a390af200
+
+
+Contest 1.3 (Advanced): Binary Text/NoText Classification
+Level 3:https://www.kaggle.com/t/657b2899610a45efbf46d8c3c8788be6
+Level 4:https://www.kaggle.com/t/8036923f3f454b59beed0d83fdb8a3a3
+Level 5:https://www.kaggle.com/t/474ddf8893fe4ed78a36ca21ae3c9e12

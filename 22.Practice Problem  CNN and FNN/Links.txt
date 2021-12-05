@@ -1,0 +1,2 @@
+Hindi:https://www.kaggle.com/c/padhai-hindi-vowel-consonant-classification
+Tamil:https://www.kaggle.com/c/padhai-tamil-vowel-consonant-classification
